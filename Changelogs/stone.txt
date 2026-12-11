@@ -1,3 +1,13 @@
+Changelog 20261123
+LineageOS 22.2
+
+* Clean flash is required from last build
+* December 2026 Security Patch
+* Compile kernel with latest clang 24.0.1
+* Rebase on latest los kernel
+* Update kernel to 5.4.305
+* Synced with latest sources
+
 Changelog 20261028
 LineageOS 22.2
 

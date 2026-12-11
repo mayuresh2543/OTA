@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1793200858,
-      "filename": "lineage-22.2-20261028-UNOFFICIAL-stone.zip",
-      "id": "1fffd5bd90cf9aec25823d99ad33c8cce51f6c4c76f564928088cf7e5b498857",
+      "datetime": 1796992395,
+      "filename": "lineage-22.2-20261211-UNOFFICIAL-stone.zip",
+      "id": "178b7983053f26503790ba27a355946946bd55437f09ab8a3b4be05498815681",
       "romtype": "UNOFFICIAL",
-      "size": 1069385445,
-      "url": "https://github.com/mayuresh-releases/LineageOS_stone/releases/download/261029/lineage-22.2-20261028-UNOFFICIAL-stone.zip",
+      "size": 1070165682,
+      "url": "https://github.com/mayuresh-releases/LineageOS_stone/releases/download/261211-A15/lineage-22.2-20261211-UNOFFICIAL-stone.zip",
       "version": "22.2"
     }
   ]
