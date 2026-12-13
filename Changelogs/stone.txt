@@ -1,3 +1,26 @@
+Changelog 20261213
+LineageOS 24.0
+
+* December 2026 Security Patch
+* Fully fix all mic related issues
+* Switch back to zygote_next (Finally fixed from los)
+* Fix aperture crashing when switching to .9x (macro cam) in video mode
+* Increase Zram sizes for all ram variants
+* Rebase on latest los kernel
+* Kang SLMK config from protium
+* Bring back core control and gpu manager (Thanks kami for impl)
+* Compile kernel with latest clang 24.0.1
+* Various fixes to parts
+* Minor tree cleanup
+* Use display blobs from fogos
+* Tweak powerhint for efficiency
+* cleanup init.qcom.rc
+* Don't pin camera app to save memory
+* Disable legacy nearby presence broadcasts
+* Downscale task snapshots to 70%
+* Disable bluetooth on first boot
+* Synced with latest sources
+
 Changelog 20261123
 LineageOS 24.0
 

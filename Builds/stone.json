@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1795424969,
+    "datetime": 1797163496,
     "type": "UNOFFICIAL",
     "version": "24.0",
     "files": [
       {
-        "filename": "lineage-24.0-20261123-UNOFFICIAL-stone.zip",
-        "sha256": "aee2a229f917acbff5c261cbe77ef450c13e4a3702be63927cbcdfec85d02ff9",
-        "size": 1172063571,
-        "url": "https://github.com/mayuresh-releases/LineageOS_stone/releases/download/261123/lineage-24.0-20261123-UNOFFICIAL-stone.zip"
+        "filename": "lineage-24.0-20261213-UNOFFICIAL-stone.zip",
+        "sha256": "18a60795887ce341a07552708176d58f5bde9584b8a6dbadc1c157a25a923519",
+        "size": 1172709638,
+        "url": "https://github.com/mayuresh-releases/LineageOS_stone/releases/download/261213/lineage-24.0-20261213-UNOFFICIAL-stone.zip"
       }
     ]
   }
