@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1794656904,
-      "filename": "lineage-20.0-20261114-UNOFFICIAL-spes.zip",
-      "id": "8fd3362ef5e85b0676fe270ca3783deb559e6f95c488bd8d39e4a4fcf8e0a2be",
+      "datetime": 1797139337,
+      "filename": "lineage-20.0-20261213-UNOFFICIAL-spes.zip",
+      "id": "1709a8686c0a6599b04cf4a99f6e2ce572c394962024e63a7122dc05d7436980",
       "romtype": "UNOFFICIAL",
-      "size": 1017036397,
-      "url": "https://github.com/mayuresh-releases/LineageOS_spes/releases/download/261114/lineage-20.0-20261114-UNOFFICIAL-spes.zip",
+      "size": 1020320022,
+      "url": "https://github.com/mayuresh-releases/LineageOS_spes/releases/download/261213/lineage-20.0-20261213-UNOFFICIAL-spes.zip",
       "version": "20.0"
     }
   ]
